@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="flow-title flow-desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif">
+  <title id="flow-title">插件的四个环节</title>
+  <desc id="flow-desc">导入、管理、开发、发布，每个环节对应的 focusany plugin 命令。</desc>
+
+  <rect width="1200" height="360" rx="28" fill="#E8EDF6"/>
+
+  <text x="56" y="64" font-size="18" font-weight="600" letter-spacing="2" fill="#3457C9">四个环节，四条命令</text>
+
+  <!-- 01 导入 -->
+  <g id="stage-import">
+    <rect x="56" y="96" width="248" height="196" rx="18" fill="#FBFCFE" stroke="#D3DBEA"/>
+    <text x="80" y="132" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#3457C9">01</text>
+    <text x="80" y="168" font-size="26" font-weight="700" fill="#171A26">导入</text>
+    <text x="80" y="204" font-size="18" fill="#4E5567">把 HTML、构建目录、ZIP</text>
+    <text x="80" y="230" font-size="18" fill="#4E5567">变成插件</text>
+    <rect x="80" y="248" width="200" height="36" rx="9" fill="#FFFFFF" stroke="#D3DBEA"/>
+    <text x="92" y="272" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#2A3040">plugin import</text>
+  </g>
+  <path d="M312 194 H326 M321 189 L327 194 L321 199" stroke="#3457C9" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- 02 管理 -->
+  <g id="stage-manage">
+    <rect x="336" y="96" width="248" height="196" rx="18" fill="#FBFCFE" stroke="#D3DBEA"/>
+    <text x="360" y="132" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#3457C9">02</text>
+    <text x="360" y="168" font-size="26" font-weight="700" fill="#171A26">管理</text>
+    <text x="360" y="204" font-size="18" fill="#4E5567">列出、打开、卸载、</text>
+    <text x="360" y="230" font-size="18" fill="#4E5567">改完配置重新装</text>
+    <rect x="360" y="248" width="200" height="36" rx="9" fill="#FFFFFF" stroke="#D3DBEA"/>
+    <text x="372" y="272" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#2A3040">plugin install</text>
+  </g>
+  <path d="M592 194 H606 M601 189 L607 194 L601 199" stroke="#3457C9" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- 03 开发 -->
+  <g id="stage-dev">
+    <rect x="616" y="96" width="248" height="196" rx="18" fill="#FBFCFE" stroke="#D3DBEA"/>
+    <text x="640" y="132" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#3457C9">03</text>
+    <text x="640" y="168" font-size="26" font-weight="700" fill="#171A26">开发</text>
+    <text x="640" y="204" font-size="18" fill="#4E5567">预检、切 prod、</text>
+    <text x="640" y="230" font-size="18" fill="#4E5567">跑一次冒烟测试</text>
+    <rect x="640" y="248" width="200" height="36" rx="9" fill="#FFFFFF" stroke="#D3DBEA"/>
+    <text x="652" y="272" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#2A3040">plugin check</text>
+  </g>
+  <path d="M872 194 H886 M881 189 L887 194 L881 199" stroke="#3457C9" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- 04 发布 -->
+  <g id="stage-publish">
+    <rect x="896" y="96" width="248" height="196" rx="18" fill="#FBFCFE" stroke="#D3DBEA"/>
+    <text x="920" y="132" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#3457C9">04</text>
+    <text x="920" y="168" font-size="26" font-weight="700" fill="#171A26">发布</text>
+    <text x="920" y="204" font-size="18" fill="#4E5567">打包后上传商店，</text>
+    <text x="920" y="230" font-size="18" fill="#4E5567">桌面端要已登录</text>
+    <rect x="920" y="248" width="200" height="36" rx="9" fill="#FFFFFF" stroke="#D3DBEA"/>
+    <text x="932" y="272" font-size="18" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#2A3040">plugin publish</text>
+  </g>
+
+  <text x="1144" y="326" font-size="18" text-anchor="end" fill="#4E5567">命令前缀统一为 focusany</text>
+</svg>
